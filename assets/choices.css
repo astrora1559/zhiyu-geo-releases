@@ -1,0 +1,145 @@
+/* The trigger fits the same grid cell as a normal action. */
+button.select.choiceTrigger {
+  justify-content:flex-start;
+  padding:0 31px 0 12px;
+  color:var(--ink);
+  background:var(--surface,#fff);
+  border:1px solid var(--line);
+  font-size:.91rem;
+  font-weight:500;
+  min-width:0;
+  text-align:left;
+}
+.choiceTrigger span {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.choiceTrigger svg {transition:transform .12s}
+button.choiceTrigger[aria-expanded="true"] {border-color:var(--green);box-shadow:0 0 0 3px var(--tint)}
+.choiceTrigger[aria-expanded="true"] svg {transform:rotate(180deg)}
+button.choiceTrigger:not([value=""]):not([data-filter="chapter"]) {background:var(--tint);color:var(--green)}
+button.choiceTrigger[data-filter="chapter"] {width:min(100%,32rem)}
+button.choiceTrigger[data-filter="chapter"] span {white-space:normal;line-height:1.55;padding:8px 0}
+/* Reserve only classic scrollbars. A hidden or floating scrollbar costs no width. */
+html.classicScroll,
+.classicScroll dialog.bankSheet,
+.classicScroll #choiceList {scrollbar-gutter:stable}
+html.choosing,dialog.choiceHost {overflow:hidden}
+@supports not (scrollbar-gutter:stable) {
+  html.classicScroll {overflow-y:scroll}
+  html.classicScroll.choosing {overflow:hidden;padding-right:var(--scroll-gap)}
+  html.classicScroll:has(dialog[open]) {overflow:hidden;padding-right:var(--scroll-gap)}
+}
+.choiceLayer {
+  position:fixed;
+  z-index:100;
+  overscroll-behavior:contain;
+  isolation:isolate;
+}
+.choiceMenu {
+  position:absolute;
+  display:flex;
+  flex-direction:column;
+  max-height:100%;
+  border-radius:17px;
+  border:1px solid var(--line);
+  background:var(--surface,#fff);
+  box-shadow:0 12px 40px #12362e22,0 2px 6px #162e2912;
+  overflow:hidden;
+}
+.choiceHead {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:4px 8px 4px 17px;
+  gap:8px;
+  flex:none;
+}
+.choiceHead h2 {font-size:1rem}
+.choiceHead button, .choiceQuery button {width:var(--touch);color:var(--muted);flex:none}
+.choiceQuery {
+  display:flex;
+  align-items:center;
+  gap:9px;
+  padding-left:12px;
+  margin:0 12px 8px;
+  background:var(--bg);
+  color:var(--muted);
+  border-radius:10px;
+  box-shadow:inset 0 0 0 1px var(--line);
+  flex:none;
+}
+.choiceQuery:focus-within {box-shadow:inset 0 0 0 1px var(--green)}
+.choiceLayer.searching .choiceMenu {height:var(--choice-height)}
+#choiceSearch {
+  min-height:var(--touch);
+  background:transparent;
+  color:var(--ink);
+  font-size:max(16px,.94rem);
+  outline:0;
+  flex:1;
+  min-width:0;
+  border:none;
+}
+#choiceList {
+  outline:0;
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  overflow:auto;
+  overscroll-behavior:contain;
+  touch-action:pan-y pinch-zoom;
+  grid-auto-rows:max-content;
+  padding:0 9px 9px;
+  row-gap:3px;
+  column-gap:6px;
+  scroll-padding-block:4px;
+  scrollbar-width:thin;
+  scrollbar-color:var(--line) transparent;
+}
+#choiceList.regions {grid-template-columns:repeat(2,minmax(0,1fr))}
+#choiceList [role="option"] {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  min-height:var(--touch);
+  padding:9px 12px;
+  border-radius:10px;
+  gap:5px;
+  color:var(--ink);
+  font-size:.94rem;
+  line-height:1.55;
+  overflow-wrap:anywhere;
+  user-select:none;
+  cursor:pointer;
+}
+#choiceList [aria-selected="false"] svg {display:none}
+#choiceList [aria-selected="true"] {color:var(--green);background:var(--tint);font-weight:650}
+#choiceList .pointed {box-shadow:inset 0 0 0 1.5px var(--green)}
+#choiceList [role="option"]:active {background:var(--tint)}
+.choiceEmpty {color:var(--muted);padding:18px;text-align:center;font-size:.9rem}
+.choiceLayer.choiceSheet {background:#11262c65;display:flex;justify-content:center;align-items:flex-end}
+dialog .choiceLayer.choiceSheet {background:#11262c36}
+.choiceSheet .choiceMenu {
+  position:relative;
+  width:min(540px,100%);
+  border-radius:21px 21px 0 0;
+  border-bottom:0;
+  max-height:calc(100% - 12px - env(safe-area-inset-top,0px));
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+.choiceSheet #choiceList {padding:4px 13px 13px}
+.choiceSheet #choiceList.years {grid-template-columns:repeat(2,minmax(0,1fr))}
+.choiceSheet #choiceList.regions {grid-template-columns:repeat(3,minmax(0,1fr))}
+.choiceSheet #choiceList.regions [role="option"] {padding:9px 7px;gap:2px;font-size:min(.94rem,4.15vw)}
+.choiceSheet .choiceHead {padding:8px 10px 8px 18px}
+.choiceSheet .choiceHead h2 {font-size:1.12rem}
+.choiceSheet #choiceList [role="option"] {padding:10px 12px}
+@media(max-width:620px) {
+  button.select.choiceTrigger {font-size:min(.92rem,4vw);padding-left:10px}
+}
+@media(hover:hover) {
+  button.select.choiceTrigger:hover {border-color:var(--green)}
+  #choiceList [aria-selected="false"]:hover, .choiceMenu button:hover {background:var(--bg)}
+}
+@media(max-height:390px) {
+  .choiceSheet .choiceHead {padding-block:0}
+  .choiceSheet .choiceHead button {min-height:40px}
+  .choiceSheet .choiceQuery {margin-bottom:2px}
+}
