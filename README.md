@@ -57,7 +57,7 @@ zhiyu-geo/
 
 - 当前源码版本：`v1.2.1`
 - 仓库用于保存网页前端源码及项目文档。
-- Android APK 计划通过 GitHub **Releases** 发布，并以独立版本附件提供。
+- Android APK 通过 GitHub **Releases** 发布，并以独立版本附件提供。
 - 每次发布请在 Release 说明中注明版本号、更新内容、适用范围及已知问题。
 
 ## 第三方组件与素材
@@ -88,7 +88,7 @@ zhiyu-geo/
 
 ## 反馈与问题
 
-如发现页面无法加载、资料缺失或功能异常，请在 GitHub 仓库的 Issues 中描述：
+如发现页面无法加载、资料缺失或功能异常，请在 GitHub 仓库的 Issues 中描述或发送邮件到jsmad@foxmail.com：
 
 - 使用的版本；
 - 浏览器及系统；
