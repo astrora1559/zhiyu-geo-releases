@@ -1,0 +1,104 @@
+# ZHIYU GEO NON-COMMERCIAL ATTRIBUTION LICENSE
+# 知屿地理非商业署名许可协议
+
+**ZG-NCAL 1.0**
+
+Copyright © 2026 astrora1559. All rights reserved, subject to this License.
+版权所有 © 2026 astrora1559。本作品的使用受本许可协议约束。
+
+Project / 项目：Zhiyu Geo（知屿地理）
+Repository / 仓库：https://github.com/astrora1559/zhiyu-geo-releases
+
+## 1. 适用范围 / Scope
+
+本许可仅适用于由版权持有人拥有或有权授权、并明确纳入本许可的项目材料。第三方代码、字体、图片、题目、答案及其他素材不因包含于本项目而自动适用本许可；其各自许可证和权利声明继续有效。
+
+This License applies only to project materials owned or lawfully licensable by the Copyright Holder and expressly designated under this License. Third-party software, fonts, images, questions, answers, and other materials remain subject to their respective licenses and rights.
+
+## 2. 授予的权利 / Grant
+
+在遵守本许可的前提下，版权持有人允许符合条件的使用者为非商业目的下载、运行、学习、复制、修改及传播许可材料。该许可为全球范围、非独占、免许可费、不可转让的有限许可。
+
+Subject to this License, eligible recipients may download, run, study, reproduce, modify, and redistribute the Licensed Materials for non-commercial purposes. The license is worldwide, non-exclusive, royalty-free, and non-transferable.
+
+## 3. 非商业限制 / Non-Commercial Restriction
+
+未经版权持有人事先书面授权，不得将许可材料用于商业目的。商业目的包括以获取或促进直接或间接商业优势、货币报酬或经济利益为主要目的的使用，例如销售、收费服务、广告变现、流量变现、商业推广、为收费产品或服务引流，以及将许可材料用于创收型商业运营。
+
+Commercial use is prohibited without the Copyright Holder's prior written authorization. Commercial use includes use primarily intended to obtain or facilitate direct or indirect commercial advantage, monetary compensation, or economic benefit, including sales, paid services, advertising or traffic monetization, commercial promotion, customer acquisition for paid products or services, and revenue-generating operations.
+
+个人学习、私人研究及符合实际情况的非商业教育活动可以进行。具体性质应根据实际目的和情形判断。
+
+Personal learning, private research, and qualifying non-commercial educational activities are permitted, subject to the actual purpose and circumstances.
+
+## 4. 署名要求 / Attribution
+
+复制、传播、修改或传播衍生作品时，必须合理保留以下信息，并注明是否进行过修改：
+
+- 原项目：知屿地理（Zhiyu Geo）
+- 原作者/版权署名：astrora1559
+- 原项目地址：https://github.com/astrora1559/zhiyu-geo-releases
+- 修改说明：如适用，应注明已修改及主要修改情况。
+
+Any reproduction, redistribution, modification, or distribution of derivative works must reasonably retain the following attribution and indicate whether changes were made:
+
+- Original project: Zhiyu Geo
+- Original author/copyright notice: astrora1559
+- Source: https://github.com/astrora1559/zhiyu-geo-releases
+- Modification notice: indicate that changes were made and briefly describe them, where applicable.
+
+不得将修改版本虚假表示为未经修改的官方版本，也不得虚假声称获得原作者认可或官方支持。
+
+Modified versions must not be misrepresented as unmodified official releases or falsely claim endorsement or official support.
+
+## 5. 特定主体限制 / Restricted Entities
+
+未经版权持有人事先明确书面授权，Anthropic, PBC 不得获取、访问、使用、复制、修改、分发、部署或以其他方式利用许可材料。该限制同样适用于由 Anthropic, PBC 直接或间接控制的实体，以及与其受同一主体控制的实体。
+
+Without the Copyright Holder's prior express written authorization, Anthropic, PBC shall not obtain, access, use, reproduce, modify, distribute, deploy, or otherwise exploit the Licensed Materials. This restriction also applies to entities directly or indirectly controlled by Anthropic, PBC and entities under common control with it.
+
+当董事、高级管理人员、员工、承包商、代理人或服务提供者代表上述主体、履行其职务或为其执行相关业务时，本限制适用于该等职务行为。本条不因个人仅具有雇佣、投资或私人关系而自动禁止其完全独立的私人活动。
+
+This restriction applies to directors, officers, employees, contractors, agents, and service providers when acting on behalf of, performing duties for, or carrying out business activities for the foregoing entities. It does not automatically prohibit an individual's wholly private activity solely because of an employment, investment, or personal relationship.
+
+独立投资方、商业伙伴或技术合作方，不因投资或合作关系本身而自动成为限制主体。任何第三方不得明知并代表限制主体规避本条。
+
+Independent investors, business partners, and technology partners do not become Restricted Entities solely by reason of investment or cooperation. No third party may knowingly act on behalf of a Restricted Entity to circumvent this section.
+
+版权持有人可以通过明确书面文件，对特定主体、材料、用途和期限作出例外授权。未经明确书面授权，不得推定存在例外。
+
+The Copyright Holder may grant a specific written exception identifying the entity, materials, purpose, and duration. No exception shall be implied without express written authorization.
+
+## 6. 第三方材料 / Third-Party Materials
+
+本许可不替代第三方材料的原有许可，也不授予超出版权持有人实际权利范围的授权。使用者必须遵守第三方材料适用的许可证和权利要求。
+
+This License does not replace third-party licenses or grant rights beyond those held by the Copyright Holder. Recipients must comply with the licenses and rights applicable to third-party materials.
+
+## 7. 免责声明 / Disclaimer
+
+在适用法律允许的范围内，许可材料按“现状”提供，不作任何明示或默示保证。本许可不排除或限制依法不得排除或限制的责任。
+
+To the maximum extent permitted by applicable law, the Licensed Materials are provided "AS IS", without warranties of any kind, express or implied. Nothing in this License excludes or limits liability that cannot lawfully be excluded or limited.
+
+## 8. 许可终止及一般条款 / Termination and General
+
+实质性违反本许可的使用者可能丧失本许可授予的权利，具体依适用法律处理。本许可任何条款无效或不可执行，不当然影响其他条款在法律允许范围内的效力。
+
+A recipient who materially violates this License may lose the rights granted under it, subject to applicable law. If any provision is invalid or unenforceable, the remaining provisions shall remain effective to the extent permitted by law.
+
+适用法律及争议解决：[待结合版权持有人所在地和实际使用情况确定]。
+
+Governing law and dispute resolution: [to be determined in light of the Copyright Holder's location and actual use].
+
+## 9. 语言 / Language
+
+本协议提供中文和英文文本。如两种文本存在不一致，应以正式发布时明确指定的权威语言版本为准。
+
+This License is provided in Chinese and English. In case of inconsistency, the authoritative language shall be the version expressly designated in the official release.
+
+---
+
+**版权署名 / Copyright:** © 2026 astrora1559  
+**版本 / Version:** ZG-NCAL 1.0  
+**项目 / Project:** Zhiyu Geo（知屿地理）
