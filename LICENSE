@@ -1,104 +1,456 @@
-# ZHIYU GEO NON-COMMERCIAL ATTRIBUTION LICENSE
 # 知屿地理非商业署名许可协议
+# ZHIYU GEO NON-COMMERCIAL ATTRIBUTION LICENSE
 
 **ZG-NCAL 1.0**
 
 Copyright © 2026 astrora1559. All rights reserved, subject to this License.
+
 版权所有 © 2026 astrora1559。本作品的使用受本许可协议约束。
 
-Project / 项目：Zhiyu Geo（知屿地理）
-Repository / 仓库：https://github.com/astrora1559/zhiyu-geo-releases
+项目名称 / Project Name：知屿地理（Zhiyu Geo）
 
-## 1. 适用范围 / Scope
+官方仓库 / Official Repository：
 
-本许可仅适用于由版权持有人拥有或有权授权、并明确纳入本许可的项目材料。第三方代码、字体、图片、题目、答案及其他素材不因包含于本项目而自动适用本许可；其各自许可证和权利声明继续有效。
-
-This License applies only to project materials owned or lawfully licensable by the Copyright Holder and expressly designated under this License. Third-party software, fonts, images, questions, answers, and other materials remain subject to their respective licenses and rights.
-
-## 2. 授予的权利 / Grant
-
-在遵守本许可的前提下，版权持有人允许符合条件的使用者为非商业目的下载、运行、学习、复制、修改及传播许可材料。该许可为全球范围、非独占、免许可费、不可转让的有限许可。
-
-Subject to this License, eligible recipients may download, run, study, reproduce, modify, and redistribute the Licensed Materials for non-commercial purposes. The license is worldwide, non-exclusive, royalty-free, and non-transferable.
-
-## 3. 非商业限制 / Non-Commercial Restriction
-
-未经版权持有人事先书面授权，不得将许可材料用于商业目的。商业目的包括以获取或促进直接或间接商业优势、货币报酬或经济利益为主要目的的使用，例如销售、收费服务、广告变现、流量变现、商业推广、为收费产品或服务引流，以及将许可材料用于创收型商业运营。
-
-Commercial use is prohibited without the Copyright Holder's prior written authorization. Commercial use includes use primarily intended to obtain or facilitate direct or indirect commercial advantage, monetary compensation, or economic benefit, including sales, paid services, advertising or traffic monetization, commercial promotion, customer acquisition for paid products or services, and revenue-generating operations.
-
-个人学习、私人研究及符合实际情况的非商业教育活动可以进行。具体性质应根据实际目的和情形判断。
-
-Personal learning, private research, and qualifying non-commercial educational activities are permitted, subject to the actual purpose and circumstances.
-
-## 4. 署名要求 / Attribution
-
-复制、传播、修改或传播衍生作品时，必须合理保留以下信息，并注明是否进行过修改：
-
-- 原项目：知屿地理（Zhiyu Geo）
-- 原作者/版权署名：astrora1559
-- 原项目地址：https://github.com/astrora1559/zhiyu-geo-releases
-- 修改说明：如适用，应注明已修改及主要修改情况。
-
-Any reproduction, redistribution, modification, or distribution of derivative works must reasonably retain the following attribution and indicate whether changes were made:
-
-- Original project: Zhiyu Geo
-- Original author/copyright notice: astrora1559
-- Source: https://github.com/astrora1559/zhiyu-geo-releases
-- Modification notice: indicate that changes were made and briefly describe them, where applicable.
-
-不得将修改版本虚假表示为未经修改的官方版本，也不得虚假声称获得原作者认可或官方支持。
-
-Modified versions must not be misrepresented as unmodified official releases or falsely claim endorsement or official support.
-
-## 5. 特定主体限制 / Restricted Entities
-
-未经版权持有人事先明确书面授权，Anthropic, PBC 不得获取、访问、使用、复制、修改、分发、部署或以其他方式利用许可材料。该限制同样适用于由 Anthropic, PBC 直接或间接控制的实体，以及与其受同一主体控制的实体。
-
-Without the Copyright Holder's prior express written authorization, Anthropic, PBC shall not obtain, access, use, reproduce, modify, distribute, deploy, or otherwise exploit the Licensed Materials. This restriction also applies to entities directly or indirectly controlled by Anthropic, PBC and entities under common control with it.
-
-当董事、高级管理人员、员工、承包商、代理人或服务提供者代表上述主体、履行其职务或为其执行相关业务时，本限制适用于该等职务行为。本条不因个人仅具有雇佣、投资或私人关系而自动禁止其完全独立的私人活动。
-
-This restriction applies to directors, officers, employees, contractors, agents, and service providers when acting on behalf of, performing duties for, or carrying out business activities for the foregoing entities. It does not automatically prohibit an individual's wholly private activity solely because of an employment, investment, or personal relationship.
-
-独立投资方、商业伙伴或技术合作方，不因投资或合作关系本身而自动成为限制主体。任何第三方不得明知并代表限制主体规避本条。
-
-Independent investors, business partners, and technology partners do not become Restricted Entities solely by reason of investment or cooperation. No third party may knowingly act on behalf of a Restricted Entity to circumvent this section.
-
-版权持有人可以通过明确书面文件，对特定主体、材料、用途和期限作出例外授权。未经明确书面授权，不得推定存在例外。
-
-The Copyright Holder may grant a specific written exception identifying the entity, materials, purpose, and duration. No exception shall be implied without express written authorization.
-
-## 6. 第三方材料 / Third-Party Materials
-
-本许可不替代第三方材料的原有许可，也不授予超出版权持有人实际权利范围的授权。使用者必须遵守第三方材料适用的许可证和权利要求。
-
-This License does not replace third-party licenses or grant rights beyond those held by the Copyright Holder. Recipients must comply with the licenses and rights applicable to third-party materials.
-
-## 7. 免责声明 / Disclaimer
-
-在适用法律允许的范围内，许可材料按“现状”提供，不作任何明示或默示保证。本许可不排除或限制依法不得排除或限制的责任。
-
-To the maximum extent permitted by applicable law, the Licensed Materials are provided "AS IS", without warranties of any kind, express or implied. Nothing in this License excludes or limits liability that cannot lawfully be excluded or limited.
-
-## 8. 许可终止及一般条款 / Termination and General
-
-实质性违反本许可的使用者可能丧失本许可授予的权利，具体依适用法律处理。本许可任何条款无效或不可执行，不当然影响其他条款在法律允许范围内的效力。
-
-A recipient who materially violates this License may lose the rights granted under it, subject to applicable law. If any provision is invalid or unenforceable, the remaining provisions shall remain effective to the extent permitted by law.
-
-适用法律及争议解决：[待结合版权持有人所在地和实际使用情况确定]。
-
-Governing law and dispute resolution: [to be determined in light of the Copyright Holder's location and actual use].
-
-## 9. 语言 / Language
-
-本协议提供中文和英文文本。如两种文本存在不一致，应以正式发布时明确指定的权威语言版本为准。
-
-This License is provided in Chinese and English. In case of inconsistency, the authoritative language shall be the version expressly designated in the official release.
+https://github.com/astrora1559/zhiyu-geo-releases
 
 ---
 
-**版权署名 / Copyright:** © 2026 astrora1559  
-**版本 / Version:** ZG-NCAL 1.0  
-**项目 / Project:** Zhiyu Geo（知屿地理）
+# 第一部分：中文版
+
+## 第一条 协议范围与基本原则
+
+1.1 本协议适用于知屿地理项目中由版权持有人创作、拥有合法授权权利，并明确采用本协议的软件代码、网页文件、文档及其他相关材料。
+
+1.2 本协议旨在允许公众在非商业条件下使用、学习、研究、复制、修改和传播项目，同时保护原作者的署名权及商业授权权益。
+
+1.3 本协议属于自定义非商业署名许可，不属于 OSI 认可的开放源代码许可证。
+
+1.4 本协议不适用于依法属于第三方的独立材料。第三方软件、字体、图片、题目、试卷、参考答案及其他素材，应遵循各自适用的许可证及权利要求。
+
+1.5 本协议未明确授予的权利，均由相应权利人保留。
+
+## 第二条 许可授予
+
+2.1 在遵守本协议全部条件的前提下，版权持有人授予符合条件的使用者一项全球范围内、非独占、免许可费、不可转让的有限使用许可。
+
+2.2 使用者可以在非商业目的下：
+
+（1）下载、安装、运行及使用项目；
+
+（2）复制和保存项目副本；
+
+（3）阅读、学习和研究项目源代码；
+
+（4）修改、调整和改编项目；
+
+（5）创建项目的衍生版本；
+
+（6）在遵守署名及其他许可条件的前提下传播项目及其修改版本；
+
+（7）将独立开发的新增模块采用其他合法许可协议。
+
+2.3 使用者可以根据自身需求修改项目，也可以将修改后的项目作为闭源作品发布，但不得违反本协议的非商业使用限制及署名要求。
+
+2.4 本协议不要求使用者公开其修改后的源代码，也不要求其将独立新增模块采用相同许可协议。
+
+2.5 使用者不得将本协议解释为商业使用授权。
+
+## 第三条 非商业使用限制
+
+3.1 未经版权持有人事先明确书面授权，任何使用者不得将本项目或受本协议约束的材料用于商业目的。
+
+3.2 本协议所称商业目的，是指以取得、促进或支持直接或间接商业优势、经济利益、货币性报酬或其他商业收益为主要目的的使用行为。
+
+3.3 商业使用包括但不限于：
+
+（1）出售、出租、转售或以其他收费形式提供本项目；
+
+（2）将本项目纳入收费产品、商业软件或付费服务；
+
+（3）通过广告展示、流量变现、付费访问或会员制度获取商业收益；
+
+（4）利用本项目为收费课程、培训、商品或其他商业服务引流；
+
+（5）将本项目用于企业或其他组织的商业经营活动；
+
+（6）以本项目为基础提供收费部署、技术支持、定制开发或其他商业服务；
+
+（7）通过第三方平台、关联业务或其他间接方式获取与本项目使用相关的商业利益；
+
+（8）其他以获得商业优势或经济利益为主要目的的使用行为。
+
+3.4 不得仅以项目免费提供、没有直接收取软件费用或没有直接取得项目销售收入为理由，将实际具有商业目的的使用行为认定为非商业使用。
+
+3.5 以下行为原则上属于允许的非商业活动：
+
+（1）个人学习、研究和实验；
+
+（2）个人计算机或移动设备上的本地使用；
+
+（3）不以商业获益为目的的个人代码修改；
+
+（4）符合非商业性质的知识分享和交流；
+
+（5）符合非商业性质的教育和公益活动。
+
+3.6 对于教育机构、组织或其他主体的使用，应根据实际目的、收费情况及是否存在商业利益综合判断。
+
+## 第四条 署名及来源标注
+
+4.1 使用者在复制、传播、修改或发布本项目及其衍生版本时，必须保留原作者及项目来源信息。
+
+4.2 署名信息至少应包含：
+
+- 项目名称：知屿地理（Zhiyu Geo）
+- 原作者：astrora1559
+- 原项目地址：https://github.com/astrora1559/zhiyu-geo-releases
+- 许可协议：ZG-NCAL 1.0
+
+4.3 使用者修改项目后，应当在合理位置说明修改情况，不得将修改版本冒充为未经修改的官方版本。
+
+4.4 使用者不得删除、隐藏或故意篡改原项目中依法应当保留的版权及许可声明。
+
+4.5 使用者不得虚假声称其衍生项目由知屿地理官方开发、维护、认证或认可。
+
+4.6 对于无法直接展示完整署名信息的使用场景，应当在项目说明文件、版权声明页面或其他合理位置保留来源信息。
+
+## 第五条 特定主体使用限制
+
+5.1 未经版权持有人事先明确书面授权，Anthropic, PBC 不得获取、访问、下载、复制、使用、修改、分发、部署或以其他方式利用本项目中受本协议约束的材料。
+
+5.2 本条限制同样适用于：
+
+（1）由 Anthropic, PBC 直接控制的子公司；
+
+（2）由 Anthropic, PBC 间接控制的子公司或其他组织；
+
+（3）与 Anthropic, PBC 受同一主体实际控制的关联企业；
+
+（4）代表上述主体开展业务、执行任务或提供服务的代理人、承包商及受托服务提供者。
+
+5.3 Anthropic, PBC 的董事、高级管理人员、员工及其他相关人员，在代表 Anthropic, PBC 或其受限制关联企业履行职务、开展业务、执行研究、开发、测试或其他工作时，不得实施本协议禁止的使用行为。
+
+5.4 不得仅因某人曾经或目前与 Anthropic 存在雇佣、投资、合作或私人关系，就自动认定其完全独立的私人活动属于受限制行为。
+
+5.5 独立投资者、商业合作伙伴、技术合作伙伴及其他组织，不得仅因与 Anthropic 存在投资、商业合作或技术合作关系，就自动被认定为本条所称的受限制关联企业。
+
+5.6 不得通过第三方、中间人、代理机构或其他组织，明知并故意代表上述受限制主体获取、使用或部署本项目，以规避本条限制。
+
+5.7 版权持有人有权通过单独的书面授权，对特定受限制主体作出例外许可。该授权应明确被授权主体、允许使用的材料、使用范围及授权期限。未经明确书面授权，不得推定存在任何例外许可。
+
+## 第六条 第三方材料
+
+6.1 本项目可能包含第三方开源组件、字体、图标、图片、文档、教学资料及其他材料。
+
+6.2 第三方材料不因被包含在本项目中而自动成为版权持有人的原创作品。
+
+6.3 使用者必须遵守第三方材料原有的许可证、版权声明及其他适用条件。
+
+6.4 本协议不授予版权持有人或使用者超出其实际权利范围的第三方材料再授权权利。
+
+6.5 如果第三方许可与本协议存在不同要求，应当在各自适用范围内遵循相应许可。
+
+## 第七条 商业授权
+
+7.1 本协议不授予任何商业使用权。
+
+7.2 有商业使用需求的个人、企业或其他组织，可以向版权持有人申请单独商业授权。
+
+7.3 商业授权应通过明确的书面协议或其他能够证明双方授权意思表示的文件完成。
+
+7.4 商业授权可以根据具体情况约定：
+
+（1）被授权主体；
+
+（2）允许使用的项目版本及功能；
+
+（3）授权范围；
+
+（4）授权期限；
+
+（5）授权费用；
+
+（6）修改及分发权限；
+
+（7）部署及运营权限；
+
+（8）其他双方约定的条件。
+
+7.5 未取得明确书面授权前，任何授权申请、沟通、讨论或付款意向均不得视为已经获得商业使用权。
+
+7.6 版权持有人保留决定是否接受商业授权申请及制定授权条件的权利。
+
+## 第八条 许可终止
+
+8.1 使用者违反本协议的，应立即停止相关违规使用行为，并承担依法应当承担的相应责任。
+
+8.2 对于实质性违反本协议的行为，版权持有人有权依法要求使用者停止侵害、删除违规内容、停止传播或采取其他必要措施。
+
+8.3 对于可以补救的违约行为，版权持有人可以根据实际情况给予合理整改期限。
+
+8.4 使用者因违反本协议而依法丧失许可资格的，不得继续以本协议作为相关使用行为的授权依据。
+
+8.5 本条不影响其他合规使用者依法取得的独立许可权利。
+
+## 第九条 免责声明
+
+9.1 本项目按照现状提供。在适用法律允许的范围内，版权持有人不对项目的完整性、准确性、持续可用性、无错误运行或特定用途适用性作出保证。
+
+9.2 使用者应自行判断项目是否适合其使用场景，并承担因安装、运行、修改、部署及使用项目而产生的相应风险。
+
+9.3 对于项目中的教学资料、题目、参考答案及其他学习内容，使用者应根据实际用途进行核验。
+
+9.4 在法律允许的范围内，版权持有人不对因使用或无法使用本项目而产生的间接损失、附带损失或后果性损失承担责任。
+
+9.5 本条不排除或限制依法不得排除或限制的责任。
+
+## 第十条 其他规定
+
+10.1 本协议应当按照适用法律进行解释和执行。
+
+10.2 本协议任何条款被认定为无效或不可执行的，不当然影响其他条款在法律允许范围内的效力。
+
+10.3 本协议的修订应明确标注版本号及发布日期。
+
+10.4 已经取得的许可，应当根据其适用的许可版本及有效书面协议确定具体权利义务。
+
+10.5 本协议的唯一权威解释语言为简体中文。英文文本为正式组成部分，但如两种文本存在不一致，以中文文本为准。
+
+10.6 本协议自正式发布之日起生效。
+
+---
+
+# PART II: ENGLISH VERSION
+
+## Article 1. Scope and General Principles
+
+1.1 This License applies to software, source code, web files, documentation, and other materials within the Zhiyu Geo project that are created by the Copyright Holder, owned by the Copyright Holder, or lawfully licensable by the Copyright Holder, and expressly designated as subject to this License.
+
+1.2 This License permits the public to use, study, research, reproduce, modify, and redistribute the Project for non-commercial purposes, while protecting attribution rights and the Copyright Holder's commercial licensing interests.
+
+1.3 This is a custom non-commercial attribution license. It is not an Open Source Initiative (OSI)-approved open-source license.
+
+1.4 This License does not apply to independent third-party materials. Third-party software, fonts, images, questions, examination papers, reference answers, and other materials remain subject to their respective licenses and applicable rights.
+
+1.5 All rights not expressly granted under this License are reserved by the relevant rights holders.
+
+## Article 2. Grant of Rights
+
+2.1 Subject to full compliance with this License, the Copyright Holder grants eligible recipients a limited, worldwide, non-exclusive, royalty-free, and non-transferable license.
+
+2.2 Recipients may, for non-commercial purposes:
+
+(a) Download, install, run, and use the Project;
+
+(b) Reproduce and retain copies of the Project;
+
+(c) Read, study, and examine the Project's source code;
+
+(d) Modify, adapt, and customize the Project;
+
+(e) Create derivative versions of the Project;
+
+(f) Redistribute the Project and modified versions, subject to attribution and all other conditions of this License;
+
+(g) License independently developed additional modules under other lawful license terms.
+
+2.3 Recipients may modify the Project according to their needs and may distribute modified versions as closed-source works, provided that they comply with the non-commercial restriction and attribution requirements of this License.
+
+2.4 This License does not require recipients to disclose the source code of their modifications or to license independently developed additional modules under the same terms.
+
+2.5 This License shall not be interpreted as granting any commercial-use rights.
+
+## Article 3. Non-Commercial Use Restriction
+
+3.1 Without the Copyright Holder's prior express written authorization, no recipient may use the Project or materials covered by this License for commercial purposes.
+
+3.2 "Commercial Purpose" means any use primarily intended to obtain, facilitate, or support direct or indirect commercial advantage, economic benefit, monetary compensation, or other commercial gain.
+
+3.3 Commercial use includes, without limitation:
+
+(a) Selling, renting, reselling, or otherwise providing the Project in exchange for payment;
+
+(b) Incorporating the Project into paid products, commercial software, or paid services;
+
+(c) Obtaining commercial revenue through advertising, traffic monetization, paid access, or membership systems;
+
+(d) Using the Project to attract customers to paid courses, training programs, products, or other commercial services;
+
+(e) Using the Project in the commercial operations of a business or other organization;
+
+(f) Providing paid deployment, technical support, custom development, or other commercial services based on the Project;
+
+(g) Obtaining commercial benefits related to the use of the Project through third-party platforms, affiliated business activities, or other indirect arrangements;
+
+(h) Any other activity primarily intended to obtain commercial advantage or economic benefit.
+
+3.4 The fact that the Project is provided free of charge, that no direct software fee is collected, or that no direct sales revenue is received shall not, by itself, make an activity non-commercial if the actual purpose of the activity is commercial.
+
+3.5 The following activities are generally permitted as non-commercial activities:
+
+(a) Personal learning, research, and experimentation;
+
+(b) Local use on personal computers or mobile devices;
+
+(c) Personal code modifications not intended to generate commercial benefits;
+
+(d) Knowledge sharing and communication conducted for non-commercial purposes;
+
+(e) Educational and public-interest activities that are genuinely non-commercial.
+
+3.6 The use of the Project by educational institutions, organizations, or other entities shall be assessed according to the actual purpose, payment arrangements, and existence of commercial benefits.
+
+## Article 4. Attribution and Source Identification
+
+4.1 When reproducing, redistributing, modifying, or publishing the Project or derivative versions, recipients must retain attribution to the original author and source.
+
+4.2 Attribution must include, at a minimum:
+
+- Project Name: Zhiyu Geo（知屿地理）
+- Original Author: astrora1559
+- Original Repository: https://github.com/astrora1559/zhiyu-geo-releases
+- License: ZG-NCAL 1.0
+
+4.3 Recipients who modify the Project must reasonably indicate the modifications made and must not misrepresent a modified version as an unmodified official release.
+
+4.4 Recipients must not remove, conceal, or intentionally alter copyright and license notices that are legally required to be retained.
+
+4.5 Recipients must not falsely claim that their derivative works are developed, maintained, certified, endorsed, or officially supported by Zhiyu Geo.
+
+4.6 Where displaying complete attribution directly is impractical, recipients must retain the source information in a project documentation file, copyright notice page, or another reasonable location.
+
+## Article 5. Restricted Entities
+
+5.1 Without the Copyright Holder's prior express written authorization, Anthropic, PBC shall not obtain, access, download, reproduce, use, modify, distribute, deploy, or otherwise exploit materials covered by this License.
+
+5.2 This restriction also applies to:
+
+(a) Subsidiaries directly controlled by Anthropic, PBC;
+
+(b) Subsidiaries or other entities indirectly controlled by Anthropic, PBC;
+
+(c) Affiliates under common actual control with Anthropic, PBC;
+
+(d) Agents, contractors, and entrusted service providers acting on behalf of, conducting business for, performing tasks for, or providing services to the foregoing entities.
+
+5.3 Directors, senior officers, employees, and other relevant personnel of Anthropic, PBC shall not engage in activities prohibited by this License when acting in their official capacities, conducting business, or performing research, development, testing, or other work on behalf of Anthropic, PBC or its restricted affiliates.
+
+5.4 An individual's wholly independent private activities shall not automatically be treated as restricted solely because that individual has or previously had an employment, investment, business, or personal relationship with Anthropic.
+
+5.5 Independent investors, business partners, technology partners, and other organizations shall not automatically be deemed restricted affiliates solely because of investment, commercial cooperation, or technical cooperation with Anthropic.
+
+5.6 No person or organization may knowingly obtain, use, or deploy the Project on behalf of a restricted entity through third parties, intermediaries, agents, or other organizations for the purpose of circumventing this Section.
+
+5.7 The Copyright Holder may grant a specific written exception to a restricted entity. Such authorization must identify the authorized entity, permitted materials, scope of use, and authorization period. No exception shall be implied without express written authorization.
+
+## Article 6. Third-Party Materials
+
+6.1 The Project may include third-party open-source components, fonts, icons, images, documentation, educational materials, and other content.
+
+6.2 The inclusion of third-party materials in the Project does not automatically make such materials original works owned by the Copyright Holder.
+
+6.3 Recipients must comply with the original licenses, copyright notices, and other applicable conditions governing third-party materials.
+
+6.4 This License does not grant the Copyright Holder or recipients any right to sublicense third-party materials beyond the rights actually held by the relevant rights holder.
+
+6.5 Where third-party licenses impose different requirements from this License, the applicable requirements shall be followed within their respective scopes.
+
+## Article 7. Commercial Authorization
+
+7.1 This License does not grant any commercial-use rights.
+
+7.2 Individuals, companies, or other organizations seeking commercial use may apply to the Copyright Holder for a separate commercial license.
+
+7.3 Commercial authorization must be established through an express written agreement or another document capable of demonstrating the parties' mutual intent to grant and accept such authorization.
+
+7.4 A commercial license may specify, as appropriate:
+
+(a) The authorized party;
+
+(b) The Project versions and features covered;
+
+(c) The scope of authorization;
+
+(d) The authorization period;
+
+(e) Licensing fees;
+
+(f) Modification and redistribution rights;
+
+(g) Deployment and operational rights;
+
+(h) Other conditions agreed upon by the parties.
+
+7.5 Until express written authorization has been obtained, an application, discussion, negotiation, or intention to make payment shall not constitute a grant of commercial-use rights.
+
+7.6 The Copyright Holder reserves the right to decide whether to accept commercial licensing applications and to determine the applicable licensing conditions.
+
+## Article 8. Termination
+
+8.1 A recipient who violates this License must cease the relevant unauthorized activities and shall bear any applicable liability under law.
+
+8.2 In the event of a material violation, the Copyright Holder may, in accordance with applicable law, require the recipient to cease infringement, remove infringing materials, stop redistribution, or take other necessary measures.
+
+8.3 Where a violation is capable of remedy, the Copyright Holder may, depending on the circumstances, provide a reasonable period for corrective action.
+
+8.4 A recipient who lawfully loses the permissions granted under this License due to a violation may no longer rely on this License as authorization for the relevant activities.
+
+8.5 This Section does not affect the independent rights lawfully granted to other compliant recipients.
+
+## Article 9. Disclaimer of Warranty and Liability
+
+9.1 The Project is provided on an "AS IS" basis. To the maximum extent permitted by applicable law, the Copyright Holder makes no warranties regarding the completeness, accuracy, continuous availability, error-free operation, or fitness of the Project for any particular purpose.
+
+9.2 Recipients are responsible for determining whether the Project is suitable for their intended use and assume the risks associated with installing, running, modifying, deploying, and using the Project.
+
+9.3 Recipients should independently verify educational materials, questions, reference answers, and other learning content included in the Project according to their intended use.
+
+9.4 To the extent permitted by law, the Copyright Holder shall not be liable for indirect, incidental, or consequential losses arising from the use of or inability to use the Project.
+
+9.5 Nothing in this Section excludes or limits liability that cannot lawfully be excluded or limited.
+
+## Article 10. Miscellaneous
+
+10.1 This License shall be interpreted and enforced in accordance with applicable law.
+
+10.2 If any provision of this License is held invalid or unenforceable, the remaining provisions shall remain effective to the extent permitted by law.
+
+10.3 Any revision to this License must clearly identify its version number and publication date.
+
+10.4 The rights already granted shall be determined according to the applicable license version and any valid written agreements.
+
+10.5 The authoritative language for interpretation of this License is Simplified Chinese. The English text forms an official part of this License; however, in the event of any inconsistency between the two texts, the Simplified Chinese text shall prevail.
+
+10.6 This License shall take effect upon its official publication.
+
+---
+
+# 许可信息 / LICENSE INFORMATION
+
+**许可名称 / License Name:**  
+知屿地理非商业署名许可协议 / Zhiyu Geo Non-Commercial Attribution License
+
+**版本 / Version:** ZG-NCAL 1.0
+
+**版权署名 / Copyright:**  
+Copyright © 2026 astrora1559.
+
+**项目名称 / Project:**  
+知屿地理 / Zhiyu Geo
+
+**官方仓库 / Official Repository:**  
+https://github.com/astrora1559/zhiyu-geo-releases
+
+**许可语言 / License Languages:**  
+简体中文及英文 / Simplified Chinese and English
+
+**解释优先语言 / Controlling Language:**  
+简体中文 / Simplified Chinese
+
+**生效方式 / Effective Date:**  
+自本协议正式发布之日起生效。  
+Effective upon official publication of this License.
+
+---
+
+**END OF LICENSE / 协议结束**
